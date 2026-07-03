@@ -1,58 +1,78 @@
-README.md
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Futsal Arena ⚽</title>
+    <style>
+        body {
+            font-family: 'Arial', sans-serif;
+            margin: 0;
+            padding: 0;
+            background: linear-gradient(135deg, #1e3a8a, #3b82f6);
+            color: white;
+            text-align: center;
+        }
+        header {
+            background: rgba(0,0,0,0.7);
+            padding: 2rem;
+        }
+        h1 { font-size: 3rem; margin: 0; }
+        .container { max-width: 1100px; margin: 0 auto; padding: 2rem; }
+        .card {
+            background: rgba(255,255,255,0.1);
+            border-radius: 15px;
+            padding: 1.5rem;
+            margin: 1rem;
+            display: inline-block;
+            width: 300px;
+            vertical-align: top;
+        }
+        button {
+            background: #eab308;
+            color: black;
+            border: none;
+            padding: 12px 24px;
+            font-size: 1.1rem;
+            border-radius: 8px;
+            cursor: pointer;
+            margin-top: 1rem;
+        }
+        button:hover { background: #facc15; }
+        footer { padding: 2rem; background: rgba(0,0,0,0.6); margin-top: 3rem; }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>⚽ Futsal Arena</h1>
+        <p>O maior hub de futsal do Brasil</p>
+    </header>
 
-# ⚽ Futsal - Guia Completo
+    <div class="container">
+        <h2>Bem-vindo ao mundo do Futsal!</h2>
+        
+        <div class="card">
+            <h3>Regras</h3>
+            <p>Quadra pequena, jogo rápido e muita técnica.</p>
+            <a href="REGRAS.md"><button>Ver Regras Completas</button></a>
+        </div>
 
-## 📌 Introdução ao Futsal
+        <div class="card">
+            <h3>Times</h3>
+            <p>Conheça os principais times de futsal do Brasil.</p>
+            <button onclick="alert('Em breve: Lista de times!')">Ver Times</button>
+        </div>
 
-O **futsal** é uma modalidade esportiva derivada do futebol, jogada em quadra coberta com 5 jogadores em cada time (4 jogadores de linha + 1 goleiro). Surgido no Uruguai na década de 1930, o futsal se popularizou rapidamente por todo o mundo...
+        <div class="card">
+            <h3>Treinamento</h3>
+            <p>Dicas, drills e exercícios para melhorar seu jogo.</p>
+            <button onclick="alert('Em breve: Dicas de treino')">Ver Dicas</button>
+        </div>
+    </div>
 
-
-/futsal-guia
-├── README.md          ← Página principal com introdução
-├── regras.md
-├── historia.md
-├── tecnicas.md
-├── imagens/           ← (pasta para fotos e diagramas)
-└── LICENSE
-
-# ⚽ Futsal - Guia Completo
-
-## 📌 Introdução ao Futsal
-
-O **futsal** é uma modalidade esportiva derivada do futebol, jogada em quadra coberta com 5 jogadores em cada time (4 jogadores de linha + 1 goleiro). Surgido no Uruguai na década de 1930, o futsal se popularizou rapidamente por todo o mundo, especialmente na América Latina e Europa.
-
-Diferente do futebol de campo, o futsal enfatiza **habilidade técnica**, **velocidade**, **controle de bola** e **tomada de decisão rápida** devido ao espaço reduzido e ao contato constante com a bola.
-
-### Por que o futsal é tão especial?
-- Desenvolvimento técnico superior para crianças e jovens
-- Alta intensidade física (muitos sprints e mudanças de direção)
-- Grande popularidade no Brasil (berço de grandes craques como Ronaldinho, Falcão, Neymar, etc.)
-- Modalidade olímpica e com Copas do Mundo próprias
-
----
-
-## 🎯 Objetivo deste Repositório
-
-Este repositório foi criado para ser um **guia completo e didático** sobre futsal, desde o básico até temas mais avançados. Ideal para:
-- Treinadores iniciantes
-- Jogadores amadores e profissionais
-- Pais e professores de educação física
-- Entusiastas do esporte
-
----
-
-## 📚 Conteúdo Disponível
-
-- **[Regras Oficiais do Futsal](./regras.md)** - Todas as regras atualizadas
-- **[História do Futsal](./historia.md)** - Como surgiu e sua evolução
-- **[Técnicas e Fundamentos](./tecnicas.md)** - Dribles, passes, finalizações e mais
-- **Treinos e Exercícios** (em breve)
-- **Táticas e Estratégias** (em breve)
-
----
-
-## 🚀 Como Começar
-
-1. **Clone o repositório**
-   ```bash
-   git clone https://github.com/SEU_USUARIO/futsal-guia.git
+    <footer>
+        <p>Feito com ❤️ para a comunidade do futsal • 2026</p>
+        <p><strong>GitHub:</strong> futsal-arena</p>
+    </footer>
+</body>
+</html>
